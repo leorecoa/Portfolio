@@ -5,7 +5,7 @@ export const PROJECTS: Project[] = [
     id: 1,
     title: "Job & Comissões",
     description: "SaaS multi-tenant para barbearias: agendamento público, agenda, clientes, comissões, vales, relatórios e fidelidade por selos com Google Wallet.",
-    image: "https://raw.githubusercontent.com/leorecoa/Job-e-Comiss-es/main/docs/assets/painel-comissoes.svg",
+    image: "/assets/job-painel-comissoes.svg",
     imageAlt: "Painel de comissões do Job & Comissões com dados de demonstração",
     imageCaption: "Captura com dados de demonstração",
     tags: ["React", "TypeScript", "Supabase", "PostgreSQL", "Google Wallet", "Asaas"],
@@ -46,28 +46,28 @@ export const PROCESS_STEPS: ProcessStep[] = [
     title: "Escopo",
     description: "Levantamento do problema, fluxos principais, regras de negócio e critérios claros para entregar valor sem complexidade desnecessária.",
     icon: "ListChecks",
-    color: "from-blue-500 to-cyan-400",
+    color: "from-[#17452f] to-[#1d5c3f]",
     tags: ["Produto", "UX", "Regras"]
   },
   {
     title: "Arquitetura",
     description: "Organização de componentes, contratos de API, modelo de dados e controle de acesso antes da implementação.",
     icon: "Network",
-    color: "from-purple-500 to-pink-500",
+    color: "from-[#17452f] to-[#1d5c3f]",
     tags: ["React", "FastAPI", "Supabase"]
   },
   {
     title: "Desenvolvimento",
     description: "Implementação com TypeScript, interfaces responsivas, lógica de negócio legível e integração segura com dados.",
     icon: "Code2",
-    color: "from-cyan-400 to-emerald-400",
+    color: "from-[#17452f] to-[#1d5c3f]",
     tags: ["TypeScript", "Tailwind", "RLS"]
   },
   {
     title: "Validação",
     description: "Revisão de build, responsividade, acessibilidade básica e comportamento em produção antes do deploy.",
     icon: "ShieldCheck",
-    color: "from-amber-400 to-orange-500",
+    color: "from-[#17452f] to-[#1d5c3f]",
     tags: ["Build", "Mobile", "Vercel"]
   }
 ];

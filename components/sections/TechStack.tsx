@@ -26,7 +26,7 @@ const TechStack: React.FC = () => {
   return (
     <section
       ref={containerRef}
-      className="py-24 md:py-40 border-y border-white/5 overflow-hidden bg-zinc-950/20 relative"
+      className="py-24 md:py-40 border-y border-[#d8ddd6] overflow-hidden bg-[#eef1ec] relative"
     >
       <div className="max-w-7xl mx-auto px-4 mb-12 md:mb-20 relative z-10 text-center md:text-left">
         <motion.div
@@ -35,11 +35,11 @@ const TechStack: React.FC = () => {
           viewport={{ once: true }}
         >
           <div className="flex items-center justify-center md:justify-start gap-4 mb-4">
-            <div className="w-8 md:w-12 h-px bg-cyan-400"></div>
-            <p className="text-[10px] md:text-xs font-bold uppercase tracking-[0.4em] text-cyan-400">Stack Tecnica</p>
+            <div className="w-8 md:w-12 h-px bg-[#17452f]"></div>
+            <p className="text-[10px] md:text-xs font-bold uppercase tracking-[0.4em] text-[#17452f]">Stack técnica</p>
           </div>
           <h2 className="text-4xl md:text-7xl font-bold font-space">
-            Ferramentas de <span className="text-white/40 italic">produto</span>
+            Ferramentas de <span className="text-[#5b665f] italic">produto</span>
           </h2>
         </motion.div>
       </div>
@@ -61,7 +61,7 @@ const TechStack: React.FC = () => {
                   style={{
                     '--neon-color': item.color,
                   } as React.CSSProperties}
-                  className="flex items-center gap-4 md:gap-8 p-6 md:p-10 glass-card rounded-2xl md:rounded-[3rem] border border-white/5 min-w-[240px] md:min-w-[360px] backdrop-blur-md transition-all duration-700 hover:border-[var(--neon-color)] hover:shadow-[0_0_40px_rgba(var(--neon-color-rgb),0.1)] group"
+                  className="flex items-center gap-4 md:gap-8 p-6 md:p-10 product-card rounded-2xl md:rounded-[3rem] border border-[#d8ddd6] min-w-[240px] md:min-w-[360px]  transition-all duration-700 hover:border-[var(--neon-color)] hover:shadow-[0_18px_40px_rgba(23,69,47,0.12)] group"
                 >
                   <div
                     className="transition-all duration-700 transform group-hover:scale-125 group-hover:rotate-6"
@@ -73,7 +73,7 @@ const TechStack: React.FC = () => {
                     <IconComponent aria-hidden="true" size={32} className="md:w-10 md:h-10" />
                   </div>
                   <div className="flex flex-col">
-                    <span className="text-2xl md:text-4xl font-space font-bold text-white/60 group-hover:text-white transition-colors tracking-tighter">
+                    <span className="text-2xl md:text-4xl font-space font-bold text-[#5b665f] group-hover:text-[#17452f] transition-colors tracking-tighter">
                       {item.name}
                     </span>
                     <span
@@ -95,7 +95,7 @@ const TechStack: React.FC = () => {
         </div>
       </motion.div>
 
-      <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-cyan-400/20 to-transparent"></div>
+      <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#17452f]/20 to-transparent"></div>
     </section>
   );
 };

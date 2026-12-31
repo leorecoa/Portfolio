@@ -5,11 +5,11 @@
 
 @layer base {
   body {
-    @apply bg-[#030303] text-white;
+    @apply bg-[#f7f7f5] text-[#17201b];
   }
 
   :focus-visible {
-    outline: 2px solid rgb(34 211 238);
+    outline: 2px solid #17452f;
     outline-offset: 4px;
   }
 }
@@ -22,5 +22,13 @@
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@layer components {
+  .product-card {
+    background: #fbfaf6;
+    border: 1px solid #d8ddd6;
+    box-shadow: 0 18px 45px rgba(23, 69, 47, 0.08);
   }
 }

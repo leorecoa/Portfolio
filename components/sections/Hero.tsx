@@ -1,99 +1,111 @@
-import React from 'react';
-import { motion, useTransform } from 'framer-motion';
+import React, { useState } from 'react';
+import { AnimatePresence, motion, useTransform } from 'framer-motion';
 import Button from '../ui/Button';
-import { Github, ArrowRight } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Github } from 'lucide-react';
 import { useMousePosition } from '../../hooks/useMousePosition';
+
+const SHOWCASE = [
+  {
+    id: 'job',
+    name: 'Job & Comissões',
+    tagline: 'Agenda, comissões e fidelidade por selos com Google Wallet para barbearias.',
+    image: '/assets/job-painel-comissoes.svg',
+    imageAlt: 'Painel de comissões do Job & Comissões com dados de demonstração',
+    caption: 'Captura com dados de demonstração',
+    href: 'https://www.jobecomissoes.com.br',
+    points: ['Agendamento público', 'Comissões e fechamento', 'Selos na Google Wallet'],
+  },
+  {
+    id: 'leianota',
+    name: 'LeiaNota',
+    tagline: 'Documentos e contas a pagar com conferência humana e fontes.',
+    image: 'https://raw.githubusercontent.com/leorecoa/LeiaNota/main/docs/assets/contas-a-pagar-desktop.png',
+    imageAlt: 'Tela de contas a pagar do LeiaNota com dados fictícios',
+    caption: 'Captura com dados fictícios',
+    href: 'https://leianota.onrender.com',
+    points: ['Leitura de notas e boletos', 'Aprovação da equipe', 'Bloqueio de duplicidade'],
+  },
+] as const;
 
 const Hero: React.FC = () => {
   const { mouseX, mouseY } = useMousePosition();
+  const [activeId, setActiveId] = useState<(typeof SHOWCASE)[number]['id']>('job');
+  const active = SHOWCASE.find(item => item.id === activeId) ?? SHOWCASE[0];
 
-  const contentX = useTransform(mouseX, [-0.5, 0.5], [-20, 20]);
-  const contentY = useTransform(mouseY, [-0.5, 0.5], [-20, 20]);
-  const rotateX = useTransform(mouseY, [-0.5, 0.5], [10, -10]);
-  const rotateY = useTransform(mouseX, [-0.5, 0.5], [-10, 10]);
-
-  const githubUrl = "https://github.com/leorecoa";
+  const contentX = useTransform(mouseX, [-0.5, 0.5], [-10, 10]);
+  const contentY = useTransform(mouseY, [-0.5, 0.5], [-8, 8]);
+  const rotateX = useTransform(mouseY, [-0.5, 0.5], [4, -4]);
+  const rotateY = useTransform(mouseX, [-0.5, 0.5], [-4, 4]);
 
   return (
-    <section
-      id="home"
-      className="relative min-h-[90vh] md:min-h-screen flex items-center justify-center overflow-hidden px-4 md:px-6 pt-24 md:pt-20"
-      style={{ perspective: '1200px' }}
-    >
-      <div aria-hidden="true" className="absolute inset-0 z-0 pointer-events-none">
-        <motion.div
-          animate={{
-            scale: [1, 1.05, 1],
-            opacity: [0.05, 0.07, 0.05],
-          }}
-          transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[140vw] h-[140vw] md:w-[110vw] md:h-[110vw] bg-cyan-500/10 blur-[120px] rounded-full will-change-transform"
-        />
-      </div>
-
-      <motion.div
-        style={{
-          x: contentX,
-          y: contentY,
-          rotateX,
-          rotateY,
-          transformStyle: 'preserve-3d',
-          willChange: 'transform'
-        }}
-        className="relative z-10 max-w-6xl w-full text-center"
-      >
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="mb-6 md:mb-8"
-        >
-          <div className="inline-flex items-center gap-2 md:gap-3 px-4 py-1.5 rounded-full border border-white/10 bg-white/5 text-[9px] md:text-[10px] font-bold uppercase tracking-[0.3em] md:tracking-[0.4em] text-cyan-400 backdrop-blur-md">
-            <span aria-hidden="true" className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
+    <section id="home" className="relative overflow-hidden px-4 pb-20 pt-32 md:px-6 md:pt-40" style={{ perspective: '1200px' }}>
+      <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
+        <motion.div style={{ x: contentX, y: contentY }} className="relative z-10">
+          <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="mb-7">
+            <span className="inline-flex items-center gap-3 rounded-full border border-[#c9d2c9] bg-[#fbfaf6] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.28em] text-[#17452f]">
+              <span aria-hidden="true" className="relative flex h-2 w-2">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#1d5c3f] opacity-60" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#17452f]" />
+              </span>
+              Desenvolvedor de produtos com IA
             </span>
-            Desenvolvedor de produtos com IA
+          </motion.div>
+
+          <motion.h1 initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }} className="mb-7 font-black leading-[0.88] tracking-tighter text-[#17201b] text-[16vw] sm:text-[11vw] lg:text-[6.2rem]">
+            LEANDRO <br />
+            <span className="text-[#17452f]">JESSÉ</span>
+          </motion.h1>
+
+          <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.7, delay: 0.15 }} className="mb-10 max-w-2xl text-base font-light leading-relaxed text-[#5b665f] md:text-xl">
+            Sou barbeiro e construo produtos com IA em produção, a partir da dor real de quem usa: Job &amp; Comissões, para barbearias, e LeiaNota, para documentos e contas a pagar.
+          </motion.p>
+
+          <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.3 }} className="flex flex-col gap-4 sm:flex-row">
+            <Button variant="primary" href="#projects">
+              Explorar projetos <ArrowRight aria-hidden="true" size={14} strokeWidth={3} />
+            </Button>
+            <Button variant="secondary" href="https://github.com/leorecoa" target="_blank">
+              <Github aria-hidden="true" size={14} /> GitHub
+            </Button>
+          </motion.div>
+        </motion.div>
+
+        <motion.div style={{ rotateX, rotateY, transformStyle: 'preserve-3d' }} initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }} className="relative z-10 rounded-[2rem] border border-[#d8ddd6] bg-[#fbfaf6] p-4 shadow-[0_24px_60px_rgba(23,69,47,0.12)] md:p-5">
+          <div role="tablist" aria-label="Produtos em destaque" className="mb-4 grid grid-cols-2 gap-2 rounded-full bg-[#eef1ec] p-1.5">
+            {SHOWCASE.map(item => (
+              <button
+                key={item.id}
+                type="button"
+                role="tab"
+                aria-selected={activeId === item.id}
+                onClick={() => setActiveId(item.id)}
+                className={`min-h-11 rounded-full px-3 text-[11px] font-bold uppercase tracking-[0.14em] transition-colors ${activeId === item.id ? 'bg-[#17452f] text-white' : 'text-[#5b665f] hover:text-[#17452f]'}`}
+              >
+                {item.name}
+              </button>
+            ))}
           </div>
+
+          <AnimatePresence mode="wait">
+            <motion.div key={active.id} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.35 }}>
+              <div className="overflow-hidden rounded-[1.4rem] border border-[#d8ddd6] bg-white">
+                <img src={active.image} alt={active.imageAlt} className="aspect-[16/10] w-full object-cover object-top" loading="eager" decoding="async" />
+              </div>
+              <p className="mt-3 text-[10px] font-bold uppercase tracking-[0.18em] text-[#8a948c]">{active.caption}</p>
+              <h2 className="mt-3 font-space text-2xl font-bold tracking-tight text-[#17201b]">{active.name}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-[#5b665f]">{active.tagline}</p>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {active.points.map(point => (
+                  <li key={point} className="rounded-full border border-[#c9d2c9] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-[#17452f]">{point}</li>
+                ))}
+              </ul>
+              <a href={active.href} target="_blank" rel="noreferrer" className="mt-5 inline-flex min-h-11 items-center gap-2 text-[11px] font-bold uppercase tracking-[0.2em] text-[#17452f] hover:underline">
+                Abrir produto <ArrowUpRight aria-hidden="true" size={14} />
+              </a>
+            </motion.div>
+          </AnimatePresence>
         </motion.div>
-
-        <motion.h1
-          initial={{ opacity: 0, scale: 0.95 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="text-[15vw] sm:text-[12vw] md:text-[8vw] font-black leading-[0.85] md:leading-[0.8] tracking-tighter mb-8 md:mb-10 text-white"
-          style={{ transform: 'translateZ(60px)' }}
-        >
-          LEANDRO <br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600">
-            JESSE
-          </span>
-        </motion.h1>
-
-        <motion.p
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="text-white/60 text-base md:text-xl max-w-2xl mx-auto mb-12 md:mb-16 font-light leading-relaxed px-4"
-          style={{ transform: 'translateZ(40px)' }}
-        >
-          Construo produtos com IA em produção: Job & Comissões, para barbearias, e LeiaNota, para documentos e contas a pagar. Arquitetura clara, regras de negócio e experiência de uso.
-        </motion.p>
-
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.4 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-6 md:gap-10 px-4"
-          style={{ transform: 'translateZ(50px)' }}
-        >
-          <Button variant="primary" href="#projects" className="w-full sm:w-auto">
-            Explorar Projetos <ArrowRight aria-hidden="true" size={14} strokeWidth={3} className="ml-2 group-hover:translate-x-1 transition-transform" />
-          </Button>
-          <Button variant="secondary" href={githubUrl} target="_blank" className="w-full sm:w-auto">
-            <Github aria-hidden="true" size={14} className="mr-2 group-hover:rotate-12 transition-transform" /> GitHub
-          </Button>
-        </motion.div>
-      </motion.div>
+      </div>
     </section>
   );
 };

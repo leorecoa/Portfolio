@@ -6,10 +6,6 @@ vi.mock('../components/ui/SplashScreen', () => ({
   default: () => <div>Portfolio loading</div>,
 }));
 
-vi.mock('../components/effects/ParticleBackground', () => ({
-  default: () => <canvas aria-label="Particle background" />,
-}));
-
 describe('App', () => {
   it('renders without crashing', () => {
     render(<App />);
