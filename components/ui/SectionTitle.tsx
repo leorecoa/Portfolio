@@ -17,8 +17,8 @@ const SectionTitle: React.FC<SectionTitleProps> = ({ label, title, subtitle }) =
         viewport={{ once: true }}
       >
         <div className="flex items-center gap-3 mb-4">
-          <span className="w-8 h-[1px] bg-cyan-400"></span>
-          <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-cyan-400">{label}</span>
+          <span className="w-8 h-[1px] bg-[#17452f]"></span>
+          <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-[#17452f]">{label}</span>
         </div>
         <h2 className="text-5xl md:text-7xl font-bold leading-[0.9] tracking-tighter">
           {title}
@@ -29,7 +29,7 @@ const SectionTitle: React.FC<SectionTitleProps> = ({ label, title, subtitle }) =
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="text-white/40 max-w-sm text-sm font-light leading-relaxed mb-2"
+          className="text-[#5b665f] max-w-sm text-sm font-light leading-relaxed mb-2"
         >
           {subtitle}
         </motion.p>

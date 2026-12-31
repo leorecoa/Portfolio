@@ -17,7 +17,7 @@ const Navbar: React.FC = () => {
   }, []);
 
   const navLinks = [
-    { name: 'Home', href: '#home' },
+    { name: 'Início', href: '#home' },
     { name: 'Sobre', href: '#about' },
     { name: 'Projetos', href: '#projects' },
     { name: 'Contato', href: '#contact' },
@@ -26,12 +26,12 @@ const Navbar: React.FC = () => {
   const githubUrl = "https://github.com/leorecoa";
 
   return (
-    <nav aria-label="Navegacao principal" className={`fixed top-0 left-0 right-0 z-[100] transition-all duration-300 ${isScrolled ? 'py-4' : 'py-8'}`}>
+    <nav aria-label="Navegação principal" className={`fixed top-0 left-0 right-0 z-[100] transition-all duration-300 ${isScrolled ? 'py-4' : 'py-8'}`}>
       <div className="max-w-7xl mx-auto px-6">
-        <div className={`glass-card rounded-full px-6 py-3 flex items-center justify-between transition-all duration-300 ${isScrolled ? 'bg-black/60 shadow-lg border-white/10 backdrop-blur-md' : 'bg-transparent border-transparent'}`}>
-          <a href="#home" aria-label="Ir para o inicio" className="text-2xl font-space font-bold tracking-tighter group flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center text-white text-xs group-hover:rotate-12 transition-transform shadow-lg shadow-cyan-500/20">LJ</div>
-            <span className="hidden sm:inline">LEANDRO<span className="text-cyan-400">JESSE</span></span>
+        <div className={`product-card rounded-full px-6 py-3 flex items-center justify-between transition-all duration-300 ${isScrolled ? 'bg-[#fbfaf6]/95 shadow-lg border-[#d8ddd6]' : 'bg-transparent border-transparent'}`}>
+          <a href="#home" aria-label="Ir para o início" className="text-2xl font-space font-bold tracking-tighter group flex items-center gap-2">
+            <div className="w-8 h-8 rounded-lg bg-[#17452f] flex items-center justify-center text-white text-xs group-hover:rotate-12 transition-transform shadow-lg ">LJ</div>
+            <span className="hidden sm:inline">LEANDRO <span className="text-[#17452f]">JESSÉ</span></span>
           </a>
 
           {/* Desktop Nav */}
@@ -40,7 +40,7 @@ const Navbar: React.FC = () => {
               <a 
                 key={link.name} 
                 href={link.href} 
-                className="text-xs font-bold text-white/60 hover:text-cyan-400 transition-colors uppercase tracking-[0.2em]"
+                className="text-xs font-bold text-[#5b665f] hover:text-[#17452f] transition-colors uppercase tracking-[0.2em]"
               >
                 {link.name}
               </a>
@@ -61,7 +61,7 @@ const Navbar: React.FC = () => {
           {/* Mobile Toggle */}
           <button
             type="button"
-            className="md:hidden text-white p-2"
+            className="md:hidden text-[#17201b] p-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label={isMobileMenuOpen ? 'Fechar menu' : 'Abrir menu'}
             aria-expanded={isMobileMenuOpen}
@@ -80,7 +80,7 @@ const Navbar: React.FC = () => {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="md:hidden fixed inset-x-6 top-24 z-[90] glass-card rounded-3xl p-8 shadow-2xl overflow-hidden backdrop-blur-2xl"
+            className="md:hidden fixed inset-x-6 top-24 z-[90] product-card rounded-3xl p-8 shadow-2xl overflow-hidden bg-[#fbfaf6]"
           >
             <div className="flex flex-col gap-6 items-center">
               {navLinks.map((link) => (
@@ -88,7 +88,7 @@ const Navbar: React.FC = () => {
                   key={link.name} 
                   href={link.href} 
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="text-2xl font-space font-bold hover:text-cyan-400 transition-colors"
+                  className="text-2xl font-space font-bold hover:text-[#17452f] transition-colors"
                 >
                   {link.name}
                 </a>
@@ -99,7 +99,7 @@ const Navbar: React.FC = () => {
                 target="_blank"
                 className="w-full"
               >
-                <Github aria-hidden="true" size={16} /> GitHub Profile
+                <Github aria-hidden="true" size={16} /> Perfil no GitHub
               </Button>
             </div>
           </motion.div>

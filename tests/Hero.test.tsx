@@ -6,7 +6,7 @@ describe('Hero', () => {
   it('presents Leandro Jesse and links to his work', () => {
     render(<Hero />);
 
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/LEANDRO\s+JESSE/i);
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/LEANDRO\s+JESSÉ/i);
     expect(screen.getByText('Desenvolvedor de produtos com IA')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /GitHub/i })).toHaveAttribute(
       'href',

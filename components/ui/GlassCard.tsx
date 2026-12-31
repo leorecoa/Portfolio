@@ -20,16 +20,16 @@ const GlassCard: React.FC<GlassCardProps> = ({
   return (
     <motion.div 
       {...props}
-      className={`relative glass-card rounded-[2.5rem] border border-white/5 transition-all duration-700 overflow-hidden ${hoverEffect ? 'hover:border-cyan-400/30' : ''} ${className}`}
+      className={`relative product-card rounded-[2.5rem] border border-[#d8ddd6] transition-all duration-700 overflow-hidden ${hoverEffect ? 'hover:border-[#17452f]/30' : ''} ${className}`}
     >
       {children}
       
       {withCorners && (
         <div className="pointer-events-none">
-          <div className="absolute top-2 left-2 w-1.5 h-1.5 bg-cyan-400 opacity-0 group-hover:opacity-100 transition-opacity shadow-[0_0_8px_rgba(34,211,238,0.8)] z-20"></div>
-          <div className="absolute top-2 right-2 w-1.5 h-1.5 bg-cyan-400 opacity-0 group-hover:opacity-100 transition-opacity shadow-[0_0_8px_rgba(34,211,238,0.8)] z-20"></div>
-          <div className="absolute bottom-2 left-2 w-1.5 h-1.5 bg-cyan-400 opacity-0 group-hover:opacity-100 transition-opacity shadow-[0_0_8px_rgba(34,211,238,0.8)] z-20"></div>
-          <div className="absolute bottom-2 right-2 w-1.5 h-1.5 bg-cyan-400 opacity-0 group-hover:opacity-100 transition-opacity shadow-[0_0_8px_rgba(34,211,238,0.8)] z-20"></div>
+          <div className="absolute top-2 left-2 w-1.5 h-1.5 bg-[#17452f] opacity-0 group-hover:opacity-100 transition-opacity z-20"></div>
+          <div className="absolute top-2 right-2 w-1.5 h-1.5 bg-[#17452f] opacity-0 group-hover:opacity-100 transition-opacity z-20"></div>
+          <div className="absolute bottom-2 left-2 w-1.5 h-1.5 bg-[#17452f] opacity-0 group-hover:opacity-100 transition-opacity z-20"></div>
+          <div className="absolute bottom-2 right-2 w-1.5 h-1.5 bg-[#17452f] opacity-0 group-hover:opacity-100 transition-opacity z-20"></div>
         </div>
       )}
     </motion.div>

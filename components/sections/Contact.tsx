@@ -9,29 +9,6 @@ const Contact: React.FC = () => {
 
   return (
     <section id="contact" className="py-32 px-4 relative overflow-hidden">
-      <motion.div
-        aria-hidden="true"
-        animate={{
-          scale: [1, 1.2, 1],
-          opacity: [0.03, 0.07, 0.03],
-          x: ['-50%', '-40%', '-50%'],
-          y: ['-50%', '-60%', '-50%']
-        }}
-        transition={{ duration: 15, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[900px] bg-blue-600/10 blur-[150px] rounded-full pointer-events-none z-0"
-      />
-
-      <motion.div
-        aria-hidden="true"
-        animate={{
-          scale: [1.2, 1, 1.2],
-          opacity: [0.02, 0.05, 0.02],
-          x: ['-40%', '-55%', '-40%'],
-          y: ['-60%', '-45%', '-60%']
-        }}
-        transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-cyan-400/5 blur-[130px] rounded-full pointer-events-none z-0"
-      />
 
       <div className="max-w-4xl mx-auto text-center relative z-10">
         <motion.div
@@ -42,10 +19,10 @@ const Contact: React.FC = () => {
         >
           <h2 className="text-5xl md:text-7xl font-bold mb-8">
             Vamos construir uma <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">aplicacao clara?</span>
+            <span className="text-[#17452f]">aplicação clara?</span>
           </h2>
-          <p className="text-xl text-white/60 mb-12 max-w-2xl mx-auto">
-            Aberto para conversar sobre produtos web, APIs, interfaces responsivas, Supabase, FastAPI e projetos com regras de negocio bem definidas.
+          <p className="text-xl text-[#5b665f] mb-12 max-w-2xl mx-auto">
+            Aberto para conversar sobre produtos web, APIs, interfaces responsivas, Supabase, FastAPI e projetos com regras de negócio bem definidas.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-10 mb-16">
@@ -62,7 +39,7 @@ const Contact: React.FC = () => {
               href={githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-4 glass-card rounded-full text-white/60 hover:text-cyan-400 hover:border-cyan-400/50 transition-all hover:scale-110 active:scale-95"
+              className="p-4 product-card rounded-full text-[#5b665f] hover:text-[#17452f] hover:border-[#17452f]/50 transition-all hover:scale-110 active:scale-95"
               aria-label="GitHub"
             >
               <Github aria-hidden="true" size={24} />
@@ -71,7 +48,7 @@ const Contact: React.FC = () => {
               href={linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-4 glass-card rounded-full text-white/60 hover:text-cyan-400 hover:border-cyan-400/50 transition-all hover:scale-110 active:scale-95"
+              className="p-4 product-card rounded-full text-[#5b665f] hover:text-[#17452f] hover:border-[#17452f]/50 transition-all hover:scale-110 active:scale-95"
               aria-label="LinkedIn"
             >
               <Linkedin aria-hidden="true" size={24} />
@@ -80,11 +57,11 @@ const Contact: React.FC = () => {
         </motion.div>
       </div>
 
-      <footer className="mt-32 pt-12 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-6 opacity-60 text-sm">
+      <footer className="mt-32 pt-12 border-t border-[#d8ddd6] flex flex-col md:flex-row items-center justify-between gap-6 opacity-60 text-sm">
         <p>(c) 2026 Leandro Jesse. Criado com React, TypeScript e Tailwind CSS.</p>
         <div className="flex gap-8">
-          <a href="#home" className="hover:text-white transition-colors">Back to top</a>
-          <a href="/privacy.html" className="hover:text-white transition-colors">Privacy</a>
+          <a href="#home" className="hover:text-[#17452f] transition-colors">Voltar ao topo</a>
+          <a href="/privacy.html" className="hover:text-[#17452f] transition-colors">Privacidade</a>
         </div>
       </footer>
     </section>
