@@ -7,7 +7,7 @@ describe('CaseStudies', () => {
   it('renders each real project case with its repository', () => {
     render(<CaseStudies />);
 
-    const repositoryLinks = screen.getAllByRole('link', { name: 'View repository' });
+    const repositoryLinks = screen.getAllByRole('link', { name: 'Ver repositório' });
 
     for (const caseStudy of CASE_STUDIES) {
       expect(screen.getByRole('heading', { name: caseStudy.title })).toBeInTheDocument();

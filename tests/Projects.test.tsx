@@ -32,6 +32,6 @@ describe('Projects', () => {
       );
     }
 
-    expect(screen.getAllByRole('link', { name: 'View case study' })).toHaveLength(PROJECTS.length);
+    expect(screen.getAllByRole('link', { name: 'Ver estudo de caso' })).toHaveLength(PROJECTS.length);
   });
 });

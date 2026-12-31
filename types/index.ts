@@ -6,6 +6,9 @@ export interface Project {
   image: string;
   tags: string[];
   link: string;
+  siteUrl?: string;
+  imageAlt?: string;
+  imageCaption?: string;
   stars?: number;
   forks?: number;
 }

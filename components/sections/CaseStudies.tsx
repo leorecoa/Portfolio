@@ -9,7 +9,7 @@ const CaseStudies: React.FC = () => (
   <section id="case-studies" className="py-20 md:py-28 px-4 bg-zinc-950/30">
     <div className="max-w-7xl mx-auto">
       <SectionTitle
-        label="Case Studies"
+        label="Estudos de caso"
         title={<>Decisões técnicas <span className="text-cyan-400">em contexto</span></>}
         subtitle="Problemas reais, escolhas de arquitetura e o estado atual de cada implementação."
       />
@@ -80,13 +80,23 @@ const CaseStudies: React.FC = () => (
                   <h4 className="text-sm font-bold uppercase tracking-widest text-white mb-3">Resultado atual</h4>
                   <p className="text-sm text-white/60 leading-relaxed">{caseStudy.outcome}</p>
                 </div>
+                {caseStudy.siteUrl && (
+                  <a
+                    href={caseStudy.siteUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="shrink-0 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-cyan-400 hover:text-white transition-colors"
+                  >
+                    Abrir site <ExternalLink aria-hidden="true" size={15} />
+                  </a>
+                )}
                 <a
                   href={caseStudy.repositoryUrl}
                   target="_blank"
                   rel="noreferrer"
                   className="shrink-0 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-cyan-400 hover:text-white transition-colors"
                 >
-                  View repository <ExternalLink aria-hidden="true" size={15} />
+                  Ver repositório <ExternalLink aria-hidden="true" size={15} />
                 </a>
               </div>
             </GlassCard>
