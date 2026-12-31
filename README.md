@@ -1,19 +1,39 @@
-# Leandro Jesse | Developer Portfolio
+# Leandro Jessé — Desenvolvedor de produtos com IA
 
-Portfolio pessoal para apresentar posicionamento profissional, projetos reais, stack tecnica e formas de contato.
+Sou barbeiro e construo sistemas a partir da dor real de quem usa: produtos em produção, com arquitetura clara, regras de negócio confiáveis e acesso seguro aos dados.
 
-## Posicionamento
+**Portfólio no ar:** https://portfolio-vert-alpha-h2mwblh056.vercel.app
 
-Full Stack Developer focused on React, TypeScript, FastAPI, Supabase and product-driven web applications.
+## Produtos em produção
 
-I build practical systems with clear architecture, reliable business logic, secure data access and polished user experience.
+### Job & Comissões
 
-## Projetos em destaque
+SaaS multi-tenant para barbearias: agendamento público em 4 passos, agenda, clientes, comissões, vales, relatórios, fidelidade por selos com Google Wallet e cobrança por assinatura via Asaas.
 
-- **RagResover**: aplicacao RAG para upload, indexacao e consulta de documentos privados com busca semantica, respostas com fontes e arquitetura local-first.
-- **Job-e-Comiss-es**: sistema de agendamento e controle de comissoes para barbearias, com booking publico, agenda interna, Supabase e regras de acesso.
-- **Mansao Maromba**: e-commerce com catalogo, carrinho, checkout protegido, autenticacao Google, historico de pedidos e regras de seguranca no Supabase.
-- **clinic-system**: API com FastAPI, PostgreSQL e Docker para estudo de backend, endpoints REST, integracao com banco e ambiente containerizado.
+![Painel de comissões do Job & Comissões com dados de demonstração](https://raw.githubusercontent.com/leorecoa/Job-e-Comiss-es/main/docs/assets/painel-comissoes.svg)
+
+*Captura com dados de demonstração.*
+
+- Site: https://www.jobecomissoes.com.br
+- Repositório: https://github.com/leorecoa/Job-e-Comiss-es
+- Stack: React, TypeScript, Supabase, PostgreSQL, Vercel
+
+### LeiaNota
+
+Documentos e contas a pagar com conferência humana: lê notas e boletos, organiza fornecedor, valor e vencimento para a equipe aprovar, barra duplicidade e mantém os documentos pesquisáveis com fontes.
+
+![Contas a pagar do LeiaNota com dados fictícios](https://raw.githubusercontent.com/leorecoa/LeiaNota/main/docs/assets/contas-a-pagar-desktop.png)
+
+*Captura com dados fictícios.*
+
+- Produção: https://leianota.onrender.com
+- Repositório: https://github.com/leorecoa/LeiaNota
+- Stack: React, TypeScript, FastAPI, Supabase, PostgreSQL
+
+## Outros projetos
+
+- **Mansão Maromba** — e-commerce com catálogo, carrinho, checkout protegido, autenticação Google, histórico de pedidos e regras de segurança no Supabase. https://github.com/leorecoa/Projeto-Site-Mansao-Maromba
+- **clinic-system** — API com FastAPI, PostgreSQL e Docker para estudo de backend, endpoints REST e ambiente containerizado. https://github.com/leorecoa/clinic-system
 
 ## Stack
 
@@ -21,42 +41,18 @@ I build practical systems with clear architecture, reliable business logic, secu
 | --- | --- |
 | Interface | React, TypeScript, Tailwind CSS |
 | Build | Vite |
-| Animacoes | Framer Motion |
-| Icones | Lucide React |
+| Animações | Framer Motion |
+| Ícones | Lucide React |
 | Backend em projetos | FastAPI |
 | Dados em projetos | Supabase, PostgreSQL |
 | Infra em projetos | Docker, Vercel |
 
-## Funcionalidades do portfolio
+## Este portfólio
 
-- Interface responsiva para desktop e mobile.
-- Estrutura baseada em componentes.
-- Secoes de apresentacao, processo, stack, projetos e contato.
-- Background interativo com particulas.
-- Animacoes controladas com Framer Motion.
-- PWA com manifest, icones e pagina publica de privacidade.
-
-## Estrutura
-
-```txt
-.
-+-- components/
-|   +-- effects/
-|   +-- layout/
-|   +-- sections/
-|   +-- ui/
-+-- docs/
-+-- hooks/
-+-- lib/
-+-- public/
-+-- types/
-+-- App.tsx
-+-- index.tsx
-+-- globals.css
-+-- tailwind.config.js
-+-- vite.config.ts
-+-- package.json
-```
+- Interface responsiva, interativa e acessível: foco visível, navegação por teclado, rótulos ARIA e suporte a movimento reduzido.
+- Seções de apresentação, processo, stack, projetos, estudos de caso e contato.
+- PWA com manifest, ícones e página pública de privacidade.
+- SEO com metadados, Open Graph/Twitter Card, dados estruturados, robots.txt e sitemap.xml.
 
 ## Como executar
 
@@ -65,13 +61,7 @@ npm install
 npm run dev
 ```
 
-## Build
-
-```bash
-npm run build
-```
-
-## Quality checks
+## Qualidade
 
 ```bash
 npm run lint
@@ -79,24 +69,10 @@ npm run test:run
 npm run build
 ```
 
-The project uses ESLint for static analysis, Vitest and React Testing Library for automated tests, and Vite for production builds.
+ESLint para análise estática, Vitest e React Testing Library para testes automatizados e Vite para build de produção. Merge somente com CI totalmente verde.
 
-The interface includes accessibility baseline improvements such as visible focus states, keyboard-friendly navigation, ARIA labels and reduced-motion support.
+## Contato
 
-The app uses Vite bundle splitting, lazy-loaded sections and resource hints to improve initial loading performance.
-
-The project includes SEO metadata, Open Graph/Twitter Card tags, structured data, robots.txt and sitemap.xml.
-
-The portfolio includes project case studies covering problem context, technical decisions, stack and implementation outcomes.
-
-## Deploy
-
-Publicado na Vercel:
-
-https://portfolio-vert-alpha-h2mwblh056.vercel.app
-
-## Links
-
+- LinkedIn: https://www.linkedin.com/in/leandro-jesse-dev/
 - GitHub: https://github.com/leorecoa
-- LinkedIn: https://www.linkedin.com/in/leandro-jess%C3%A9-7b575539a/
 - Privacidade: `/privacy.html`

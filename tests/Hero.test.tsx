@@ -7,7 +7,7 @@ describe('Hero', () => {
     render(<Hero />);
 
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/LEANDRO\s+JESSE/i);
-    expect(screen.getByText('Full Stack Developer')).toBeInTheDocument();
+    expect(screen.getByText('Desenvolvedor de produtos com IA')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /GitHub/i })).toHaveAttribute(
       'href',
       'https://github.com/leorecoa',

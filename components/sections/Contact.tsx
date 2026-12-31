@@ -5,7 +5,7 @@ import { Send, Github, Linkedin } from 'lucide-react';
 
 const Contact: React.FC = () => {
   const githubUrl = "https://github.com/leorecoa";
-  const linkedinUrl = "https://www.linkedin.com/in/leandro-jess%C3%A9-7b575539a/";
+  const linkedinUrl = "https://www.linkedin.com/in/leandro-jesse-dev/";
 
   return (
     <section id="contact" className="py-32 px-4 relative overflow-hidden">
