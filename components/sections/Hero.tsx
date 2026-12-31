@@ -52,7 +52,7 @@ const Hero: React.FC = () => {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
             </span>
-            Full Stack Developer
+            Desenvolvedor de produtos com IA
           </div>
         </motion.div>
 
@@ -76,7 +76,7 @@ const Hero: React.FC = () => {
           className="text-white/60 text-base md:text-xl max-w-2xl mx-auto mb-12 md:mb-16 font-light leading-relaxed px-4"
           style={{ transform: 'translateZ(40px)' }}
         >
-          Construo aplicacoes web com React, TypeScript, FastAPI, Supabase e PostgreSQL, focando em arquitetura clara, regras de negocio e experiencia de uso.
+          Construo produtos com IA em produção: Job & Comissões, para barbearias, e LeiaNota, para documentos e contas a pagar. Arquitetura clara, regras de negócio e experiência de uso.
         </motion.p>
 
         <motion.div

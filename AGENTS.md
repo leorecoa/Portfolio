@@ -4,9 +4,11 @@
 
 Este projeto é o portfólio web de Leandro Jessé, publicado na Vercel.
 
-Objetivo atual: preparar o portfólio para funcionar como PWA e, posteriormente, ser empacotado como app Android via Trusted Web Activity/Bubblewrap para publicação na Google Play.
+Objetivo atual: apresentar o posicionamento profissional e os produtos em produção, mantendo o portfólio como PWA e, posteriormente, podendo ser empacotado como app Android via Trusted Web Activity/Bubblewrap para publicação na Google Play.
 
-O agente deve atuar com cautela, fazendo alterações pequenas, verificáveis e justificadas.
+Posicionamento oficial: **Desenvolvedor de produtos com IA**. Produtos em destaque: **Job & Comissões** (https://www.jobecomissoes.com.br) e **LeiaNota**. Nomes antigos de produto e posicionamentos substituídos não devem voltar ao portfólio. Sem cliente, número ou resultado inventado; captura de tela com dado fictício declarado. README atualizado no mesmo PR de qualquer mudança de fato público. Identidade visual nova somente com amostra aprovada antes de aplicar, sem regressão visual.
+
+O agente deve atuar com cautela, fazendo alterações pequenas, verificáveis e justificadas, uma frente por vez, sem desfazer o que já funciona. Merge somente com CI totalmente verde, conferindo checks da main e produção depois. Título de PR e commit profissionais e técnicos, no formato `tipo(escopo): verbo no infinitivo + objeto`, com descrição do que mudou, por quê e como foi testado.
 
 ---
 
@@ -64,8 +66,10 @@ Evite refatorações grandes.
 
 Não mudar arquitetura, estrutura de pastas, nomes de componentes ou padrões visuais sem necessidade direta.
 
-O foco atual é apenas:
+O foco atual é:
 
+* posicionamento, conteúdo e projetos em destaque;
+* identidade visual aprovada em amostra;
 * PWA;
 * manifest;
 * ícones;

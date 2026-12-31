@@ -5,7 +5,7 @@ const About: React.FC = () => {
   return (
     <section id="about" className="py-24 md:py-32 px-4 overflow-hidden relative bg-zinc-950/40">
       <div aria-hidden="true" className="absolute top-1/2 left-0 -translate-y-1/2 text-[15vw] font-black text-white/[0.01] whitespace-nowrap pointer-events-none select-none uppercase tracking-tighter">
-        FULL STACK DEVELOPER - REACT - TYPESCRIPT - FASTAPI
+        DESENVOLVEDOR DE PRODUTOS COM IA - REACT - TYPESCRIPT - FASTAPI
       </div>
 
       <div className="max-w-7xl mx-auto relative z-10">
@@ -18,7 +18,7 @@ const About: React.FC = () => {
           >
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-cyan-400/20 bg-cyan-400/5 text-cyan-400 text-[9px] md:text-[10px] font-bold uppercase tracking-[0.2em] mb-6">
               <span aria-hidden="true" className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
-              Perfil Tecnico
+              Perfil técnico
             </div>
             <h2 className="text-4xl md:text-7xl font-bold mb-8 md:mb-10 leading-[1] md:leading-[0.9] tracking-tighter">
               Produtos web com <br />
@@ -26,13 +26,13 @@ const About: React.FC = () => {
             </h2>
             <div className="space-y-6 md:space-y-8 text-base md:text-lg text-white/60 leading-relaxed font-light">
               <p className="border-l-2 border-cyan-400/30 pl-4 md:pl-6 italic text-white/70">
-                "Full Stack Developer focused on React, TypeScript, FastAPI, Supabase and product-driven web applications."
+                "Desenvolvedor de produtos com IA: sistemas em produção, construídos a partir da dor real de quem usa."
               </p>
               <p>
-                I build practical systems with clear architecture, reliable business logic, secure data access and polished user experience.
+                Sou barbeiro e construo os produtos que a minha própria operação pediu: agenda, comissões e fidelidade para barbearias no Job & Comissões; documentos e contas a pagar com conferência humana no LeiaNota.
               </p>
               <p className="hidden md:block">
-                Minha abordagem combina frontend responsivo, APIs bem organizadas, bancos relacionais e regras de acesso para transformar requisitos em aplicacoes orientadas a produto.
+                Minha abordagem combina frontend responsivo, APIs bem organizadas, bancos relacionais e regras de acesso para transformar requisitos em aplicações orientadas a produto.
               </p>
             </div>
 
@@ -72,7 +72,7 @@ const About: React.FC = () => {
 
                 <div className="absolute bottom-6 left-6 md:bottom-10 md:left-10 z-20">
                   <p className="text-white text-2xl md:text-3xl font-space font-bold tracking-tighter">Leandro Jesse</p>
-                  <p className="text-cyan-400 uppercase tracking-[0.2em] text-[8px] md:text-[10px] font-bold mt-1">Full Stack Developer</p>
+                  <p className="text-cyan-400 uppercase tracking-[0.2em] text-[8px] md:text-[10px] font-bold mt-1">Desenvolvedor de produtos com IA</p>
                 </div>
               </div>
             </div>
