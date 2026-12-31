@@ -6,6 +6,9 @@ export interface Project {
   image: string;
   tags: string[];
   link: string;
+  siteUrl?: string;
+  imageAlt?: string;
+  imageCaption?: string;
   // Optional GitHub metadata
   stars?: number;
   forks?: number;

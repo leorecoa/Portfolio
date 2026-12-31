@@ -3,6 +3,7 @@ export type CaseStudy = {
   title: string;
   subtitle: string;
   repositoryUrl: string;
+  siteUrl?: string;
   status: string;
   stack: string[];
   problem: string;
@@ -14,30 +15,32 @@ export type CaseStudy = {
 
 export const CASE_STUDIES: CaseStudy[] = [
   {
-    slug: 'ragresover',
-    title: 'RagResover',
-    subtitle: 'RAG para consultar documentos privados com busca semântica e respostas acompanhadas de fontes.',
-    repositoryUrl: 'https://github.com/leorecoa/RagResover',
-    status: 'Em desenvolvimento',
-    stack: ['FastAPI', 'React', 'TypeScript', 'PostgreSQL', 'pgvector', 'MinIO', 'Docker', 'OpenAI', 'Ollama'],
-    problem: 'Consultar acervos privados exige transformar arquivos heterogêneos em contexto pesquisável sem perder a origem de cada resposta.',
-    solution: 'Uma pipeline recebe documentos, faz parsing e chunking, gera embeddings e persiste vetores para busca semântica. O chat recupera contexto relevante e apresenta as fontes utilizadas.',
-    highlights: ['Upload e parsing de documentos', 'Chunking e embeddings', 'Busca vetorial com pgvector', 'Chat RAG com fontes', 'Dashboard React'],
-    technicalDecisions: ['PostgreSQL e pgvector mantêm dados e vetores no mesmo ambiente', 'MinIO armazena os arquivos brutos', 'Isolamento por tenant delimita documentos e consultas', 'Provedores OpenAI e Ollama permitem operação cloud ou local-first'],
-    outcome: 'A base funcional integra ingestão, recuperação semântica e chat com fontes, com evolução ativa da qualidade de retrieval e da operação multi-tenant.',
+    slug: 'job-e-comissoes',
+    title: 'Job & Comissões',
+    subtitle: 'SaaS multi-tenant para barbearias: agenda, comissões, fidelidade por selos e cobrança por assinatura.',
+    repositoryUrl: 'https://github.com/leorecoa/Job-e-Comiss-es',
+    siteUrl: 'https://www.jobecomissoes.com.br',
+    status: 'Em produção — piloto controlado',
+    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'RLS', 'Google Wallet', 'Asaas'],
+    problem: 'Donos de barbearia perdem cliente por esquecimento, respondem WhatsApp com cliente na cadeira e fecham comissão na memória, sem separar os dados de cada loja.',
+    solution: 'Agendamento público em 4 passos com a cara da barbearia, agenda e clientes por loja, comissões e vales, fechamento do mês, cartão de selos que o cliente salva na Google Wallet e agenda direto dele, e cobrança por assinatura.',
+    highlights: ['Agendamento público com a identidade da barbearia', 'Agenda, clientes e equipe por loja', 'Comissões, vales e fechamento do mês', 'Fidelidade por selos com Google Wallet', 'Confirmação por e-mail com a cara da loja', 'Cobrança por assinatura via Asaas'],
+    technicalDecisions: ['Isolamento multi-tenant com RLS no PostgreSQL', 'Segredos somente em variáveis de ambiente no servidor', 'Webhook de pagamento com conferência de valor e idempotência', 'Merge somente com CI verde e conferência em produção'],
+    outcome: 'Produto em produção em piloto controlado, com cobrança real validada de ponta a ponta e cartão de fidelidade aprovado na Google Wallet. Abertura comercial ampla é decisão de negócio, não pendência técnica.',
   },
   {
-    slug: 'job-e-comiss-es',
-    title: 'Job e Comissões',
-    subtitle: 'Sistema comercial para agenda, atendimento e comissões de uma barbearia.',
-    repositoryUrl: 'https://github.com/leorecoa/Job-e-Comiss-es',
-    status: 'MVP funcional',
-    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'RLS'],
-    problem: 'Uma operação de barbearia precisa conciliar booking público, agenda por profissional e dados financeiros sem permitir conflitos ou acesso indevido.',
-    solution: 'O produto combina agendamento público com uma área interna para barbeiros, serviços, agenda diária, status de atendimento e conexão com comissões.',
-    highlights: ['Booking público', 'Agenda diária por barbeiro', 'Cadastro de serviços e profissionais', 'Status de agendamento', 'Integração com financeiro e comissões'],
-    technicalDecisions: ['Supabase concentra autenticação e banco PostgreSQL', 'Políticas RLS protegem dados por perfil de acesso', 'Validação de horários evita reservas conflitantes', 'Status explícitos representam o ciclo do atendimento'],
-    outcome: 'O MVP cobre o fluxo comercial principal, do agendamento do cliente ao acompanhamento interno e aos dados usados no cálculo de comissões.',
+    slug: 'leianota',
+    title: 'LeiaNota',
+    subtitle: 'Documentos e contas a pagar com conferência humana, para equipes financeiras e escritórios de contabilidade.',
+    repositoryUrl: 'https://github.com/leorecoa/LeiaNota',
+    siteUrl: 'https://leianota.onrender.com',
+    status: 'Em produção — piloto pago em preparação',
+    stack: ['React', 'TypeScript', 'FastAPI', 'Supabase', 'PostgreSQL', 'Render'],
+    problem: 'Contas a pagar ainda vivem em planilha: nota e boleto chegam, alguém digita fornecedor, valor e vencimento na mão e o documento some quando precisam conferir.',
+    solution: 'O sistema lê o documento, organiza os campos para a equipe conferir e aprovar, barra duplicidade, mantém tudo pesquisável com a fonte e exporta para o fluxo financeiro.',
+    highlights: ['Leitura de notas e boletos em PDF', 'Conferência humana antes de aprovar', 'Bloqueio de documento duplicado', 'Busca nos documentos com fontes', 'Exportação dos dados aprovados'],
+    technicalDecisions: ['Extração determinística com revisão humana, sem prometer precisão que não foi medida em documento real', 'Isolamento por organização', 'Sessão com cookie httpOnly', 'Páginas públicas de termos, privacidade e suporte'],
+    outcome: 'Produto no ar com login, upload, contas a pagar e exportação provados com dados fictícios declarados. O próximo passo é o piloto pago medindo tempo e precisão em documentos reais.',
   },
   {
     slug: 'mansao-maromba',

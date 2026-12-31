@@ -16,9 +16,9 @@ const Projects: React.FC = () => {
     <section id="projects" className="py-20 md:py-24 px-4 relative bg-[#030303]">
       <div className="max-w-7xl mx-auto">
         <SectionTitle
-          label="Selected Works"
+          label="Trabalhos selecionados"
           title={<>Projetos <br className="md:hidden" /><span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-white/40 to-white/10 italic">reais</span></>}
-          subtitle="Sistemas desenvolvidos com foco em arquitetura clara, regras de negocio, controle de acesso e experiencia de uso."
+          subtitle="Sistemas desenvolvidos com foco em arquitetura clara, regras de negócio, controle de acesso e experiência de uso."
         />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
@@ -45,7 +45,7 @@ const Projects: React.FC = () => {
                     <div className="absolute inset-0 z-0">
                       <img
                         src={project.image}
-                        alt={`Imagem representando o projeto ${project.title}`}
+                        alt={project.imageAlt ?? `Imagem representando o projeto ${project.title}`}
                         loading="lazy"
                         decoding="async"
                         className="w-full h-full object-cover grayscale opacity-20 group-hover:grayscale-0 group-hover:opacity-40 transition-all duration-1000 group-hover:scale-105"
@@ -70,12 +70,28 @@ const Projects: React.FC = () => {
                         {project.description}
                       </p>
 
+                      {project.imageCaption && (
+                        <p className="text-[10px] uppercase tracking-widest text-white/40 mb-4">{project.imageCaption}</p>
+                      )}
+
+                      {project.siteUrl && (
+                        <a
+                          href={project.siteUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          aria-label={`Abrir site ${project.title}`}
+                          className="inline-flex items-center gap-2 mb-4 mr-6 text-[10px] font-bold uppercase tracking-widest text-cyan-400 hover:text-white transition-colors"
+                        >
+                          Abrir site <ArrowUpRight aria-hidden="true" size={14} />
+                        </a>
+                      )}
+
                       {caseStudySlug && (
                         <a
                           href={`#case-${caseStudySlug}`}
                           className="inline-flex items-center gap-2 mb-6 text-[10px] font-bold uppercase tracking-widest text-cyan-400 hover:text-white transition-colors"
                         >
-                          View case study <ArrowRight aria-hidden="true" size={14} />
+                          Ver estudo de caso <ArrowRight aria-hidden="true" size={14} />
                         </a>
                       )}
 
