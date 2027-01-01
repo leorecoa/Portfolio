@@ -42,13 +42,13 @@ const Projects: React.FC = () => {
                   className="group h-full"
                 >
                   <ProductCard className="p-5 md:p-7 flex flex-col min-h-[480px] h-full">
-                    <div className="relative z-0 mb-6 overflow-hidden rounded-[1.4rem] border border-[#d8ddd6] bg-white">
+                    <div className="relative z-0 mb-6 overflow-hidden rounded-[1.4rem] border border-[#d8ddd6] bg-[#f7f7f5]">
                       <img
                         src={project.image}
                         alt={project.imageAlt ?? `Imagem representando o projeto ${project.title}`}
                         loading="lazy"
                         decoding="async"
-                        className="aspect-[16/10] w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                        className={`aspect-[16/10] w-full ${project.imageCaption ? 'object-contain' : 'object-cover object-top transition-transform duration-700 group-hover:scale-105'}`}
                       />
                     </div>
 
