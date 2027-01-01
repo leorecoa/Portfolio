@@ -13,6 +13,7 @@ const SHOWCASE = [
     imageAlt: 'Painel de comissões do Job & Comissões com dados de demonstração',
     caption: 'Captura com dados de demonstração',
     href: 'https://www.jobecomissoes.com.br',
+    domain: 'jobecomissoes.com.br',
     points: ['Agendamento público', 'Comissões e fechamento', 'Selos na Google Wallet'],
   },
   {
@@ -23,6 +24,7 @@ const SHOWCASE = [
     imageAlt: 'Tela de contas a pagar do LeiaNota com dados fictícios',
     caption: 'Captura com dados fictícios',
     href: 'https://leianota.onrender.com',
+    domain: 'leianota.onrender.com',
     points: ['Leitura de notas e boletos', 'Aprovação da equipe', 'Bloqueio de duplicidade'],
   },
 ] as const;
@@ -38,8 +40,8 @@ const Hero: React.FC = () => {
   const rotateY = useTransform(mouseX, [-0.5, 0.5], [-4, 4]);
 
   return (
-    <section id="home" className="relative overflow-hidden px-4 pb-20 pt-32 md:px-6 md:pt-40" style={{ perspective: '1200px' }}>
-      <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
+    <section id="home" className="relative overflow-hidden px-4 pb-16 pt-28 md:px-6 md:pt-36" style={{ perspective: '1200px' }}>
+      <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[0.92fr_1.08fr] lg:gap-14">
         <motion.div style={{ x: contentX, y: contentY }} className="relative z-10">
           <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="mb-7">
             <span className="inline-flex items-center gap-3 rounded-full border border-[#c9d2c9] bg-[#fbfaf6] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.28em] text-[#17452f]">
@@ -51,12 +53,12 @@ const Hero: React.FC = () => {
             </span>
           </motion.div>
 
-          <motion.h1 initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }} className="mb-7 font-black leading-[0.88] tracking-tighter text-[#17201b] text-[16vw] sm:text-[11vw] lg:text-[6.2rem]">
+          <motion.h1 initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }} className="mb-6 font-black leading-[0.9] tracking-tighter text-[#17201b] text-[15vw] sm:text-[10vw] lg:text-[5.4rem]">
             LEANDRO <br />
             <span className="text-[#17452f]">JESSÉ</span>
           </motion.h1>
 
-          <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.7, delay: 0.15 }} className="mb-10 max-w-2xl text-base font-light leading-relaxed text-[#5b665f] md:text-xl">
+          <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.7, delay: 0.15 }} className="mb-8 max-w-xl text-base font-light leading-relaxed text-[#5b665f] md:text-lg">
             Sou barbeiro e construo produtos com IA em produção, a partir da dor real de quem usa: Job &amp; Comissões, para barbearias, e LeiaNota, para documentos e contas a pagar.
           </motion.p>
 
@@ -69,7 +71,21 @@ const Hero: React.FC = () => {
             </Button>
           </motion.div>
 
-          <div aria-hidden="true" className="mt-10 flex items-center gap-4">
+          <dl className="mt-10 grid max-w-xl grid-cols-3 divide-x divide-[#d8ddd6] border-y border-[#d8ddd6] py-4">
+            {[
+              ['2', 'produtos em produção'],
+              ['CI verde', 'antes de cada merge'],
+              ['Tela real', 'QA no aparelho'],
+            ].map(([value, label]) => (
+              <div key={label} className="px-3 first:pl-0">
+                <dt className="sr-only">{label}</dt>
+                <dd className="font-space text-base font-bold tracking-tight text-[#17452f] md:text-lg">{value}</dd>
+                <dd className="mt-0.5 text-[10px] font-bold uppercase tracking-[0.14em] text-[#5b665f]">{label}</dd>
+              </div>
+            ))}
+          </dl>
+
+          <div aria-hidden="true" className="mt-8 flex items-center gap-4">
             <div className="trilha-selos flex items-center gap-2">
               {Array.from({ length: 10 }).map((_, index) => (
                 <span
@@ -103,8 +119,20 @@ const Hero: React.FC = () => {
 
           <AnimatePresence mode="wait">
             <motion.div key={active.id} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.35 }}>
-              <div className="overflow-hidden rounded-[1.4rem] border border-[#d8ddd6] bg-white">
-                <img src={active.image} alt={active.imageAlt} className="aspect-[16/10] w-full object-cover object-top" loading="eager" decoding="async" />
+              <div className="overflow-hidden rounded-[1.4rem] border border-[#d8ddd6] bg-[#f7f7f5]">
+                <div className="flex items-center gap-3 border-b border-[#d8ddd6] bg-[#fbfaf6] px-4 py-2.5">
+                  <span aria-hidden="true" className="flex gap-1.5">
+                    <span className="h-2.5 w-2.5 rounded-full bg-[#d8ddd6]" />
+                    <span className="h-2.5 w-2.5 rounded-full bg-[#d8ddd6]" />
+                    <span className="h-2.5 w-2.5 rounded-full bg-[#17452f]" />
+                  </span>
+                  <span className="truncate rounded-full bg-[#eef1ec] px-2.5 py-1 text-[10px] font-semibold tracking-wide text-[#5b665f] sm:px-3 sm:text-[11px]">{active.domain}</span>
+                  <span className="ml-auto inline-flex shrink-0 items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-[#17452f]">
+                    <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#1d5c3f]" />
+                    <span className="hidden sm:inline">Em produção</span>
+                  </span>
+                </div>
+                <img src={active.image} alt={active.imageAlt} className="aspect-[16/9] w-full object-contain" loading="eager" decoding="async" />
               </div>
               <p className="mt-3 text-[10px] font-bold uppercase tracking-[0.18em] text-[#8a948c]">{active.caption}</p>
               <h2 className="mt-3 font-space text-2xl font-bold tracking-tight text-[#17201b]">{active.name}</h2>

@@ -49,7 +49,7 @@ Documentos e contas a pagar com conferência humana: lê notas e boletos, organi
 
 ## Este portfólio
 
-- Interface responsiva, interativa e acessível: foco visível, navegação por teclado, rótulos ARIA e suporte a movimento reduzido.
+- Interface responsiva, interativa e acessível: foco visível, navegação por teclado, rótulos ARIA e suporte a movimento reduzido. Capturas de produto exibidas inteiras, sem corte lateral, no hero e nos cartões de projetos.
 - Seções de apresentação, processo, stack, projetos, estudos de caso e contato.
 - PWA com manifest, favicon e ícones na identidade editorial, cartão de compartilhamento próprio (1200×630) e página pública de privacidade.
 - SEO com metadados, Open Graph/Twitter Card, dados estruturados, robots.txt e sitemap.xml.
