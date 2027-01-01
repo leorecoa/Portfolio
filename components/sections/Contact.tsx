@@ -30,7 +30,7 @@ const Contact: React.FC = () => {
               Enviar e-mail <Send aria-hidden="true" size={18} />
             </Button>
             <Button variant="secondary" href={githubUrl} target="_blank">
-              GitHub Profile
+              Perfil no GitHub
             </Button>
           </div>
 

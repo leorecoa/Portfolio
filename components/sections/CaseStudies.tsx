@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { ExternalLink } from 'lucide-react';
 import { CASE_STUDIES } from '../../lib/caseStudies';
-import GlassCard from '../ui/GlassCard';
+import ProductCard from '../ui/ProductCard';
 import SectionTitle from '../ui/SectionTitle';
 
 const CaseStudies: React.FC = () => (
@@ -26,7 +26,7 @@ const CaseStudies: React.FC = () => (
             viewport={{ once: true }}
             transition={{ delay: index * 0.05 }}
           >
-            <GlassCard hoverEffect={false} className="p-6 md:p-10 lg:p-12">
+            <ProductCard hoverEffect={false} className="p-6 md:p-10 lg:p-12">
               <header className="border-b border-[#d8ddd6] pb-8 mb-8">
                 <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
                   <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#17452f]">{caseStudy.status}</span>
@@ -99,7 +99,7 @@ const CaseStudies: React.FC = () => (
                   Ver repositório <ExternalLink aria-hidden="true" size={15} />
                 </a>
               </div>
-            </GlassCard>
+            </ProductCard>
           </motion.article>
         ))}
       </div>

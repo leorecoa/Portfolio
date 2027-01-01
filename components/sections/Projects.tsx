@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ExternalLink, Star, GitFork, ArrowRight, ArrowUpRight } from 'lucide-react';
 import { useGithubRepos } from '../../hooks/useGithubRepos';
 import { CASE_STUDIES } from '../../lib/caseStudies';
-import GlassCard from '../ui/GlassCard';
+import ProductCard from '../ui/ProductCard';
 import SectionTitle from '../ui/SectionTitle';
 
 const caseSlugByRepository = new Map(CASE_STUDIES.map(caseStudy => [caseStudy.repositoryUrl, caseStudy.slug]));
@@ -41,7 +41,7 @@ const Projects: React.FC = () => {
                   transition={{ delay: index * 0.1 }}
                   className="group h-full"
                 >
-                  <GlassCard className="p-5 md:p-7 flex flex-col min-h-[480px] h-full">
+                  <ProductCard className="p-5 md:p-7 flex flex-col min-h-[480px] h-full">
                     <div className="relative z-0 mb-6 overflow-hidden rounded-[1.4rem] border border-[#d8ddd6] bg-white">
                       <img
                         src={project.image}
@@ -125,7 +125,7 @@ const Projects: React.FC = () => {
                         </a>
                       </div>
                     </div>
-                  </GlassCard>
+                  </ProductCard>
                 </motion.div>
                 );
               })

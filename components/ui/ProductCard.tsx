@@ -3,14 +3,14 @@ import React from 'react';
 import { motion, HTMLMotionProps } from 'framer-motion';
 
 // Omitimos as propriedades que conflitam entre os tipos nativos do React e do Framer Motion
-interface GlassCardProps extends Omit<HTMLMotionProps<"div">, "onDrag" | "onDragStart" | "onDragEnd" | "onDragOver"> {
+interface ProductCardProps extends Omit<HTMLMotionProps<"div">, "onDrag" | "onDragStart" | "onDragEnd" | "onDragOver"> {
   children: React.ReactNode;
   className?: string;
   hoverEffect?: boolean;
   withCorners?: boolean;
 }
 
-const GlassCard: React.FC<GlassCardProps> = ({ 
+const ProductCard: React.FC<ProductCardProps> = ({ 
   children, 
   className = '', 
   hoverEffect = true,
@@ -36,4 +36,4 @@ const GlassCard: React.FC<GlassCardProps> = ({
   );
 };
 
-export default GlassCard;
+export default ProductCard;

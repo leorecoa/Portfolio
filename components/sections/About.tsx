@@ -39,15 +39,15 @@ const About: React.FC = () => {
             <div className="mt-10 md:mt-12 flex flex-wrap gap-8 md:gap-12">
               <div>
                 <p className="text-2xl md:text-3xl font-bold font-space text-[#17201b]">React</p>
-                <p className="text-[8px] md:text-[10px] uppercase tracking-widest text-[#5b665f] font-bold">Frontend</p>
+                <p className="text-[8px] md:text-[10px] uppercase tracking-widest text-[#5b665f] font-bold">Interface</p>
               </div>
               <div>
                 <p className="text-2xl md:text-3xl font-bold font-space text-[#17201b]">FastAPI</p>
-                <p className="text-[8px] md:text-[10px] uppercase tracking-widest text-[#5b665f] font-bold">Backend</p>
+                <p className="text-[8px] md:text-[10px] uppercase tracking-widest text-[#5b665f] font-bold">Servidor</p>
               </div>
               <div>
                 <p className="text-2xl md:text-3xl font-bold font-space text-[#17201b]">Supabase</p>
-                <p className="text-[8px] md:text-[10px] uppercase tracking-widest text-[#5b665f] font-bold">Data Access</p>
+                <p className="text-[8px] md:text-[10px] uppercase tracking-widest text-[#5b665f] font-bold">Dados</p>
               </div>
             </div>
           </motion.div>
