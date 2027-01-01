@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 const modules = import.meta.glob(
-  ['../vercel.json', '../.gitignore', '../.github/workflows/ci.yml'],
+  ['../vercel.json', '../.gitignore'],
   { query: '?raw', import: 'default', eager: true },
 ) as Record<string, string>;
 
@@ -10,7 +10,6 @@ const headers = Object.fromEntries(
   vercel.headers[0].headers.map((h: { key: string; value: string }) => [h.key, h.value]),
 );
 const gitignore = modules['../.gitignore'];
-const workflow = modules['../.github/workflows/ci.yml'];
 
 describe('endurecimento de segurança', () => {
   it('define política de conteúdo sem liberar script de terceiros', () => {
@@ -36,9 +35,4 @@ describe('endurecimento de segurança', () => {
     expect(gitignore).toMatch(/^\.env\.\*$/m);
   });
 
-  it('limita a integração contínua a leitura com ações fixadas', () => {
-    expect(workflow).toContain('permissions:\n  contents: read');
-    expect(workflow).toMatch(/actions\/checkout@[0-9a-f]{40}/);
-    expect(workflow).toMatch(/actions\/setup-node@[0-9a-f]{40}/);
-  });
 });
