@@ -71,6 +71,8 @@ npm run build
 
 ESLint para análise estática, Vitest e React Testing Library para testes automatizados e Vite para build de produção. Merge somente com CI totalmente verde.
 
+Cabeçalhos de segurança definidos em `vercel.json` (política de conteúdo restrita às origens usadas, sem incorporação em quadros de terceiros, política de referência e de permissões), arquivos `.env` fora do repositório e fluxo de integração contínua com permissão somente de leitura e ações fixadas por revisão.
+
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/leandro-jesse-dev/
