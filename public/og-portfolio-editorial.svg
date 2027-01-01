@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f7f7f5"/>
+  <rect width="1200" height="14" fill="#17452f"/>
+  <text x="90" y="112" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="4" fill="#17452f">PORTFÓLIO</text>
+  <rect x="990" y="84" width="120" height="120" rx="24" fill="#fbfaf6" stroke="#17452f" stroke-width="3"/>
+  <text x="1050" y="152" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#17452f">LJ</text>
+  <text x="90" y="212" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700" fill="#17201b">Leandro Jessé</text>
+  <text x="90" y="282" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#17452f">Desenvolvedor de produtos com IA</text>
+  <line x1="90" y1="330" x2="1110" y2="330" stroke="#d8ddd6" stroke-width="2"/>
+  <text x="90" y="398" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#17201b"><tspan font-weight="700">Job &amp; Comissões</tspan><tspan>  — sistema para barbearias</tspan></text>
+  <text x="90" y="458" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#17201b"><tspan font-weight="700">LeiaNota</tspan><tspan>  — documentos e contas a pagar</tspan></text>
+  <text x="90" y="562" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#5a645e">portfolio-vert-alpha-h2mwblh056.vercel.app</text>
+</svg>

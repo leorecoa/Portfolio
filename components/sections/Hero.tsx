@@ -68,6 +68,21 @@ const Hero: React.FC = () => {
               <Github aria-hidden="true" size={14} /> GitHub
             </Button>
           </motion.div>
+
+          <div aria-hidden="true" className="mt-10 flex items-center gap-4">
+            <div className="trilha-selos flex items-center gap-2">
+              {Array.from({ length: 10 }).map((_, index) => (
+                <span
+                  key={index}
+                  className="h-3 w-3 rounded-full border border-[#17452f]"
+                  style={{ animationDelay: `${index * 0.36}s` }}
+                />
+              ))}
+            </div>
+            <span className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#5b665f]">
+              Cliente que volta
+            </span>
+          </div>
         </motion.div>
 
         <motion.div style={{ rotateX, rotateY, transformStyle: 'preserve-3d' }} initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }} className="relative z-10 rounded-[2rem] border border-[#d8ddd6] bg-[#fbfaf6] p-4 shadow-[0_24px_60px_rgba(23,69,47,0.12)] md:p-5">
