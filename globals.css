@@ -32,3 +32,15 @@
     box-shadow: 0 18px 45px rgba(23, 69, 47, 0.08);
   }
 }
+
+/* Trilha de selos: animação própria do portfólio, referência ao cartão
+   de fidelidade do Job & Comissões. Movimento reduzido já é tratado acima. */
+@keyframes selo-preenche {
+  0%, 8% { background: transparent; transform: scale(0.72); }
+  16%, 86% { background: #17452f; transform: scale(1); }
+  96%, 100% { background: transparent; transform: scale(0.72); }
+}
+
+.trilha-selos span {
+  animation: selo-preenche 5.2s ease-in-out infinite;
+}

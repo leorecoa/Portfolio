@@ -1,6 +1,5 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
-  <rect width='100' height='100' rx='25' fill='#030303'/>
-  <text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='50' fill='#22d3ee' style='filter: drop-shadow(0 0 5px #22d3ee);'>
-    LJ
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#17452f"/>
+  <rect x="7" y="7" width="86" height="86" rx="18" fill="#fbfaf6"/>
+  <text x="50" y="54" dominant-baseline="middle" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="40" fill="#17452f">LJ</text>
 </svg>

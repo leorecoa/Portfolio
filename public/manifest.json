@@ -10,40 +10,44 @@
   "lang": "pt-BR",
   "background_color": "#f7f7f5",
   "theme_color": "#f7f7f5",
-  "categories": ["portfolio", "productivity", "developer"],
+  "categories": [
+    "portfolio",
+    "productivity",
+    "developer"
+  ],
   "icons": [
     {
-      "src": "/icons/icon-192.png",
+      "src": "/icons/icon-editorial-192.png",
       "type": "image/png",
       "sizes": "192x192",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-512.png",
+      "src": "/icons/icon-editorial-512.png",
       "type": "image/png",
       "sizes": "512x512",
       "purpose": "any"
     },
     {
-      "src": "/icons/maskable-192.png",
+      "src": "/icons/maskable-editorial-192.png",
       "type": "image/png",
       "sizes": "192x192",
       "purpose": "maskable"
     },
     {
-      "src": "/icons/maskable-512.png",
+      "src": "/icons/maskable-editorial-512.png",
       "type": "image/png",
       "sizes": "512x512",
       "purpose": "maskable"
     },
     {
-      "src": "/icons/icon.svg",
+      "src": "/icons/favicon-editorial.svg",
       "type": "image/svg+xml",
       "sizes": "any",
       "purpose": "any"
     },
     {
-      "src": "/icons/maskable-icon.svg",
+      "src": "/icons/maskable-editorial.svg",
       "type": "image/svg+xml",
       "sizes": "any",
       "purpose": "maskable"
